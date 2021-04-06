@@ -4,6 +4,15 @@ mainnet service:
 testnet service:
 `systemctl --user start armory-testnet.service`
 
+Other user services:
+
+```
+cctracker-mainnet.service
+cctracker-testnet.service
+bitcoind-mainnet.service
+bitcoind-testnet.service
+```
+
 To deploy new version:
 
 ```
